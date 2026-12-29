@@ -1,0 +1,33 @@
+Atraso por estado,,,,
+Ordenado da maior para a menor taxa • atrasados = ARRED(pedidos × taxa; 0),,,,
+Estado,Pedidos entregues,Pedidos atrasados,Taxa de atraso,Observação
+AL,397,"=ROUND(B5*0.2141,0)","=IF(B5=0,0,C5/B5)",
+MA,717,"=ROUND(B6*0.1743,0)","=IF(B6=0,0,C6/B6)",
+SE,335,"=ROUND(B7*0.1522,0)","=IF(B7=0,0,C7/B7)",
+PI,476,"=ROUND(B8*0.1387,0)","=IF(B8=0,0,C8/B8)",
+CE,1279,"=ROUND(B9*0.1376,0)","=IF(B9=0,0,C9/B9)",
+RR,41,"=ROUND(B10*0.122,0)","=IF(B10=0,0,C10/B10)",Volume pequeno: taxa oscila fácil
+BA,3256,"=ROUND(B11*0.1216,0)","=IF(B11=0,0,C11/B11)",
+RJ,12353,"=ROUND(B12*0.121,0)","=IF(B12=0,0,C12/B12)",
+PA,946,"=ROUND(B13*0.1121,0)","=IF(B13=0,0,C13/B13)",
+ES,1995,"=ROUND(B14*0.1073,0)","=IF(B14=0,0,C14/B14)",
+PB,517,"=ROUND(B15*0.1044,0)","=IF(B15=0,0,C15/B15)",
+TO,274,"=ROUND(B16*0.0985,0)","=IF(B16=0,0,C16/B16)",
+MS,701,"=ROUND(B17*0.097,0)","=IF(B17=0,0,C17/B17)",
+PE,1593,"=ROUND(B18*0.096,0)","=IF(B18=0,0,C18/B18)",
+RN,474,"=ROUND(B19*0.0928,0)","=IF(B19=0,0,C19/B19)",
+SC,3547,"=ROUND(B20*0.082,0)","=IF(B20=0,0,C20/B20)",
+GO,1957,"=ROUND(B21*0.0654,0)","=IF(B21=0,0,C21/B21)",
+RS,5344,"=ROUND(B22*0.0608,0)","=IF(B22=0,0,C22/B22)",
+MT,886,"=ROUND(B23*0.0598,0)","=IF(B23=0,0,C23/B23)",
+DF,2080,"=ROUND(B24*0.0567,0)","=IF(B24=0,0,C24/B24)",
+MG,11355,"=ROUND(B25*0.0458,0)","=IF(B25=0,0,C25/B25)",
+SP,40495,"=ROUND(B26*0.0449,0)","=IF(B26=0,0,C26/B26)",Maior volume do país
+PR,4923,"=ROUND(B27*0.0404,0)","=IF(B27=0,0,C27/B27)",
+AC,80,"=ROUND(B28*0.0375,0)","=IF(B28=0,0,C28/B28)",Volume pequeno: taxa oscila fácil
+AP,67,"=ROUND(B29*0.0299,0)","=IF(B29=0,0,C29/B29)",Volume pequeno: taxa oscila fácil
+RO,243,"=ROUND(B30*0.0288,0)","=IF(B30=0,0,C30/B30)",
+AM,145,"=ROUND(B31*0.0276,0)","=IF(B31=0,0,C31/B31)",Volume pequeno: taxa oscila fácil
+TOTAL,=SUM(B5:B31),=SUM(C5:C31),"=IF(B32=0,0,C32/B32)",Soma dos estados
+Conferência entregues,,=B32-Resumo!B5,"=IF(ABS(C34)<=10,""OK ✓ (arredondamento)"",""VERIFICAR"")",
+Conferência atrasados,,=C32-Resumo!B6,"=IF(ABS(C35)<=10,""OK ✓ (arredondamento)"",""VERIFICAR"")",

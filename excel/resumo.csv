@@ -1,0 +1,12 @@
+Operação Olist — Resumo executivo,,
+KPIs por fórmula a partir da base conferida • @paulohenryke.dev,,
+Indicador,Valor,Como é calculado
+Pedidos entregues,='Como conferir'!B5,Base conferida (aba Como conferir)
+Pedidos atrasados,='Como conferir'!B6,Base conferida (aba Como conferir)
+Taxa de atraso,"=IF(B5=0,0,B6/B5)",Pedidos atrasados ÷ pedidos entregues
+Nota média geral,='Como conferir'!B7,"Base conferida; 4,29 no prazo × 2,27 atrasado"
+Receita total aproximada,='Como conferir'!B8,Base conferida aproximada
+Ticket médio,"=IF(B5=0,0,B9/B5)",Receita total ÷ pedidos entregues
+Conferência da taxa,"=IF(ABS(B7-6.77%)<0.0005,""OK ✓"",""VERIFICAR"")","Compara a taxa calculada com 6,77% validado"
+Conferência do ticket,"=IF(ABS(B10-140.93)<0.01,""OK ✓"",""VERIFICAR"")","Compara o ticket calculado com R$ 140,93 validado"
+"Leitura: atraso de 6,77% concentrado no Nordeste; nota cai de 4,29 (no prazo) para 2,27 (atrasado); receita concentrada em poucas categorias.",,

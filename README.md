@@ -1,6 +1,6 @@
-# Análise de e-commerce brasileiro com Pandas
+# Análise de e-commerce brasileiro — Pandas, SQL, Power BI e Excel
 
-Análise da base pública da Olist (Kaggle), com cerca de 100 mil pedidos de 2016 a 2018, para responder: onde a operação perde — no atraso, na categoria ou na região?
+Projeto completo de análise da base pública da Olist (Kaggle), com cerca de 100 mil pedidos de 2016 a 2018, para responder: onde a operação perde — no atraso, na categoria ou na região? Os mesmos números foram conferidos em quatro ferramentas: **Python/Pandas, SQL, Power BI e Excel**, sempre batendo entre si (96.470 pedidos entregues, 6.534 atrasados, taxa de atraso de 6,77%, nota 4,29 no prazo contra 2,27 atrasado, ticket médio de R$ 140,93).
 
 ## Perguntas
 - Qual é a taxa geral de atraso das entregas?
@@ -42,6 +42,16 @@ Nessa etapa apareceu outro erro de leitura: o Power BI interpretou preços como 
 Também há uma [apresentação visual do dashboard](apresentacao-dashboard-olist.html), em HTML, com os mesmos números, conclusões e método.
 
 O dashboard foi montado com assistência de IA, com as medidas e os números conferidos por mim contra o Pandas e o SQL antes de publicar.
+
+## Excel enxuto
+A última etapa foi uma planilha executiva de KPIs (`kpi-olist.xlsx`, mantida no computador; as abas estão publicadas aqui em CSV na pasta `excel/`), com 4 abas:
+
+- **Resumo** — KPIs por fórmula a partir da base conferida: 96.470 entregues, 6.534 atrasados, taxa de 6,77% calculada (atrasados ÷ entregues), nota média 4,09, receita total aproximada de R$ 13,6 milhões e ticket médio de R$ 140,93 por fórmula. Conferências de taxa e ticket mostrando **OK ✓**.
+- **Por estado** — 27 estados ordenados da maior taxa (AL 21,41%) à menor (AM 2,76%), com atrasados e taxa recalculados por fórmula e conferência de total dentro do arredondamento.
+- **Por categoria** — top 10 de receita, ticket por fórmula onde há itens (beleza e saúde R$ 130,16), total de R$ 8.475.957,56 com conferência **OK ✓**. O top 10 concentra **62,34%** da receita total: poucas categorias puxam o faturamento, e volume não é receita.
+- **Como conferir** — método, base Pandas/SQL/Power BI, os dois erros pegos nas conferências (8,11% → 6,77% e preço lido 100× maior) e a limitação dos dados de 2016 a 2018.
+
+Método: nenhum KPI digitado solto — taxa, ticket e totais saem de fórmulas ligadas à base conferida, com células de conferência comparando o calculado com o valor validado nas outras ferramentas.
 
 ## Conclusões
 1. Taxa geral de atraso: 6,77% dos pedidos entregues.

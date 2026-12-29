@@ -1,0 +1,16 @@
+Receita por categoria — top 10,,,,
+Receita validada em SQL/Pandas • ticket = receita ÷ itens,,,,
+Categoria,Receita,Itens,Ticket médio,Observação
+beleza_saude,1258681.34,9670,"=IF(OR(C5="""",C5=0),""—"",B5/C5)",Maior receita
+relogios_presentes,1205005.68,5991,"=IF(OR(C6="""",C6=0),""—"",B6/C6)",Ticket alto
+cama_mesa_banho,1036988.68,11115,"=IF(OR(C7="""",C7=0),""—"",B7/C7)","Mais itens, ticket menor: volume ≠ receita"
+esporte_lazer,988048.97,,"=IF(OR(C8="""",C8=0),""—"",B8/C8)",
+informatica_acessorios,911954.32,,"=IF(OR(C9="""",C9=0),""—"",B9/C9)",
+moveis_decoracao,729762.49,,"=IF(OR(C10="""",C10=0),""—"",B10/C10)",
+cool_stuff,635290.85,,"=IF(OR(C11="""",C11=0),""—"",B11/C11)",
+utilidades_domesticas,632248.66,,"=IF(OR(C12="""",C12=0),""—"",B12/C12)",
+automotivo,592720.11,,"=IF(OR(C13="""",C13=0),""—"",B13/C13)",
+ferramentas_jardim,485256.46,,"=IF(OR(C14="""",C14=0),""—"",B14/C14)",
+TOTAL TOP 10,=SUM(B5:B14),=SUM(C5:C14),—,Soma das 10 maiores categorias
+Conferência total top 10,,=B15-8475957.56,"=IF(ABS(C17)<0.01,""OK ✓"",""VERIFICAR"")",
+Participação do top 10 na receita total,,=B15/Resumo!B9,Receita concentrada em poucas categorias,

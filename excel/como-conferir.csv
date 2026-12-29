@@ -1,0 +1,12 @@
+Como conferir,,
+"Fontes, base conferida e limitações",,
+Base conferida (Pandas/SQL/Power BI),Valor,Origem / observação
+Pedidos entregues,96470,"Base entregue com data de entrega; Pandas, SQL e Power BI"
+Pedidos atrasados,6534,Entrega após o dia prometido (comparação por dia corrido)
+Nota média geral,4.09,"Power BI; no prazo 4,29 e atrasado 2,27"
+Receita total aproximada (R$),13595517.1,Derivada do ticket médio conferido × pedidos entregues; Power BI exibiu 14 Mi
+"• Confira: Resumo puxa a base desta aba por fórmula; taxa e ticket são calculados, não digitados.",,
+• Por estado: atrasados = ARRED(pedidos × taxa validada; 0). A soma dos estados pode diferir poucos pedidos da base por arredondamento das taxas publicadas — a conferência mostra a diferença.,,
+• Por categoria: top 10 por receita (SQL/Pandas). Ticket = receita ÷ itens quando há itens validados.,,
+"• Limitação: dados Olist de 2016–2018; descrevem aquele período, não a operação atual.",,
+"• Erros pegos na conferência: taxa 8,11% corrigida para 6,77% e leitura de preço ×100 no Power BI corrigida.",,
