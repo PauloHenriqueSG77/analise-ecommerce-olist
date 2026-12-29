@@ -23,6 +23,26 @@ Os mesmos números foram refeitos em SQL (SQLite), na pasta `SQL/`, para conferi
 
 Foi nessa conferência que apareceu um erro da primeira versão: comparar data e hora contava entrega no próprio dia como atraso e inflava a taxa para 8,11%. Corrigido para comparar só o dia, Pandas e SQL fecham nos mesmos 6,77%.
 
+## Dashboard em Power BI
+Os mesmos números foram montados em um dashboard no Power BI Desktop, com duas páginas, para conferir Pandas e SQL em uma terceira ferramenta:
+
+- **Operação** — cards de pedidos entregues, pedidos atrasados, taxa de atraso e nota média; gráfico da taxa de atraso por estado e gráfico da nota média de pedidos no prazo contra atrasados.
+- **Receita** — cards de receita total e ticket médio; gráfico de receita por categoria (top 10) e rosca com as 5 categorias que mais faturam.
+
+Medidas DAX criadas: `Pedidos entregues`, `Pedidos atrasados`, `Taxa de atraso`, `Receita total`, `Ticket médio` e `Nota média`. A coluna calculada `Atrasado` marca 1 só para pedido entregue depois do dia previsto (entregar no próprio dia conta como no prazo), 0 para entregue no prazo e fica em branco nos demais casos.
+
+Números conferidos no dashboard, batendo com Pandas e SQL: 96.470 pedidos entregues, 6.534 atrasados, taxa de atraso de 6,77%, nota média geral de 4,09 (4,29 no prazo contra 2,27 atrasado) e ticket médio de R$ 140,93.
+
+Nessa etapa apareceu outro erro de leitura: o Power BI interpretou preços como `58.90` no formato brasileiro e leu `5890`, inflando a receita em 100 vezes. Corrigida a leitura da coluna de preços, a receita voltou ao valor conferido. Conferir número em mais de uma ferramenta pega esse tipo de erro antes de virar conclusão.
+
+![Página Operação do dashboard Power BI](powerbi/operacao.svg)
+
+![Página Receita do dashboard Power BI](powerbi/receita.svg)
+
+Também há uma [apresentação visual do dashboard](apresentacao-dashboard-olist.html), em HTML, com os mesmos números, conclusões e método.
+
+O dashboard foi montado com assistência de IA, com as medidas e os números conferidos por mim contra o Pandas e o SQL antes de publicar.
+
 ## Conclusões
 1. Taxa geral de atraso: 6,77% dos pedidos entregues.
 2. Atraso concentrado no Nordeste: Alagoas 21,41%, Maranhão 17,43%, Sergipe 15,22%, Bahia 12,16%. São Paulo, maior volume (40.495 pedidos), atrasa só 4,49%.
