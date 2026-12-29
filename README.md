@@ -1,5 +1,7 @@
 # Análise de e-commerce brasileiro — Pandas, SQL, Power BI e Excel
 
+> **[Ver apresentação online](https://paulohenriquesg77.github.io/analise-ecommerce-olist/)**
+
 Projeto completo de análise da base pública da Olist (Kaggle), com cerca de 100 mil pedidos de 2016 a 2018, para responder: onde a operação perde — no atraso, na categoria ou na região? Os mesmos números foram conferidos em quatro ferramentas: **Python/Pandas, SQL, Power BI e Excel**, sempre batendo entre si (96.470 pedidos entregues, 6.534 atrasados, taxa de atraso de 6,77%, nota 4,29 no prazo contra 2,27 atrasado, ticket médio de R$ 140,93).
 
 ## Perguntas
