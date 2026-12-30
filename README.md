@@ -68,3 +68,11 @@ Dados de 2016 a 2018, de uma fase antiga da Olist. O diagnóstico não represent
 Baixe a base pública em https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce, coloque os CSVs na pasta `dados/` e rode `analise_olist.ipynb` do começo ao fim.
 
 Para a parte SQL: rode os scripts `SQL/importar_*.py` para montar o banco `SQL/olist.db` e depois `python SQL/rodar_consulta.py SQL/05_receita_categoria.sql` (troque pelo arquivo da consulta que quiser).
+
+## Parâmetros de segurança e código limpo
+
+Regra permanente dos meus projetos (definida em 30/12/2026): revisar antes de publicar — nenhum segredo no frontend, entradas validadas, consultas parametrizadas, saída escapada contra XSS, permissão conferida em acesso por id (IDOR/BOLA), servidor sem chamar endereço arbitrário (SSRF), senha só com hash forte e salt, limite contra abuso de requisições, rotas administrativas sem exposição/enumeração e erro genérico para o usuário. Código limpo: nomes claros, funções pequenas com uma responsabilidade, erro explícito, testes das regras e refatoração sem mudar comportamento. Abaixo, o que se aplica **neste** projeto — sem afirmar proteção que ele não tem.
+
+- **Aplica:** nenhum segredo/chave no repositório; base pública da Olist (Kaggle), sem dado pessoal meu. Entradas são arquivos CSV locais conferidos na limpeza (pedidos entregues com data, uma avaliação por pedido). Consultas SQL são arquivos fixos do projeto, executados localmente — não há entrada de usuário virando SQL. Números conferidos em Pandas, SQL, Power BI e Excel antes de concluir.
+- **Não se aplica:** login/senha, pagamento, upload, servidor web, XSS, IDOR/BOLA, SSRF, rate limit e rota administrativa — é análise local de dados públicos, sem aplicação exposta. O script `rodar_consulta.py` executa o arquivo SQL que **eu** passo na linha de comando; não deve receber arquivo de terceiro sem leitura prévia.
+- **Código limpo:** método e limitações documentados, erro de regra de atraso (8,11% → 6,77%) e de leitura de preço registrados, KPI por fórmula/conferência em vez de número digitado solto.
